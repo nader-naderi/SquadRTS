@@ -1,0 +1,6 @@
+{
+  "name": "NDRSquad.Runtime",
+  "rootNamespace": "NDRSquad",
+  "references": [],
+  "autoReferenced": true
+}

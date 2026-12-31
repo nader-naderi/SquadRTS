@@ -1,0 +1,13 @@
+{
+  "name": "NDRSquad.EditModeTests",
+  "references": [
+    "NDRSquad.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

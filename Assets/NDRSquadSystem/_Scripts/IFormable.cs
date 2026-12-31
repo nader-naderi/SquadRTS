@@ -29,6 +29,8 @@ namespace NDRSquad
         public void SetPositions(List<Transform> units, Transform target)
         {
             int count = units.Count;
+            if (count == 0) return;
+            if (count == 1) { units[0].position = target.position; return; }
             float radius = count * 1.5f;
             float angle = 90f / (count - 1);
 
